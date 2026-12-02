@@ -60,7 +60,7 @@ export default function Hero() {
             machine learning.
           </p>
           <a
-            href={`HYUN_RESUME.pdf`}
+            href={`${import.meta.env.BASE_URL}resume/HYUN_RESUME.pdf`}
             download="HYUN_RESUME.pdf"
             className="btn resume-btn"
           >
