@@ -59,6 +59,14 @@ export default function Hero() {
             I build web applications and explore software development, AI, and
             machine learning.
           </p>
+          <a
+            href={`${import.meta.env.BASE_URL}HYUN_RESUME.pdf`}
+            download="Placeholder.pdf"
+            className="btn resume-btn"
+          >
+            <i className="bi bi-download me-2"></i>
+            Download Resume
+          </a>
         </div>
 
         <div className="col-10 col-md-4 d-none d-md-block">

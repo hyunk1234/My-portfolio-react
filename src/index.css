@@ -93,6 +93,28 @@
     transform: scaleX(1);
     transform-origin: bottom left;
 }
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  background-color: #6f42c1;
+  color: #fff;
+  border: 2px solid #6f42c1;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+  background-color: transparent;
+  color: #6f42c1;
+  transform: translateY(-3px);
+}
+
 /*adding animation to home section image*/
 .home img {
     animation: floating 4s ease-in-out infinite;

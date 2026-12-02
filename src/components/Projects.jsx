@@ -39,7 +39,6 @@ export default function Projects() {
             repo.name.toLowerCase() !== "junbeom",
         );
 
-        // Fetch languages for each repository
         const projectsWithLanguages = await Promise.all(
           filteredProjects.map(async (repo) => {
             try {
